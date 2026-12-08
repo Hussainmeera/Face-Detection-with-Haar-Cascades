@@ -61,9 +61,10 @@ Step 5: Exit loop and close windows when ESC key (key code 27) is pressed
 
 Step 6: Release video capture and destroy all OpenCV windows
 # PROGRAM:
-NAME: DAKSHINA MOORTHY N D
+NAME: MEERA HUSSAIN A
 
-REG NO: 212224230049
+REG NO: 212224230155
+
 ```
 import cv2
 import matplotlib.pyplot as plt
